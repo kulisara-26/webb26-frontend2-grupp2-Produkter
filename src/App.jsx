@@ -2,9 +2,9 @@
 import './App.css'
 import { Routes, Route} from "react-router-dom";
 
-import Footer from "./components/Footer.jsx";
+import Footer from "./components/Footer";
 
-import Hearder from "./components/Hearder.jsx";
+import Hearder from "./components/Hearder";
 
 
 function App() {

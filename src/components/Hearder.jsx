@@ -1,7 +1,7 @@
 import { NavLink } from "react-router-dom";
-import styles from "./Header.module.css";
+import styles from "./Hearder.module.css";
 
-function Header(){
+function Hearder(){
     return(
     <header className={styles.header}>
         <div className={styles.inner}>
@@ -17,4 +17,4 @@ function Header(){
     
  )   
 }
-export default Header;
+export default Hearder;
