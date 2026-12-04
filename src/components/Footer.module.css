@@ -1,0 +1,25 @@
+.footer {
+ 
+ color: rgb(31, 5, 158);
+ text-align: center;
+ padding: 32px 24px;
+ background-color: rgb(202, 230, 239);
+ padding: 20px;
+}
+
+.footer p {
+ margin: 0 0 8px;
+}
+
+.footer a {
+ color: #fff;
+}
+p{
+  background-color:  rgb(202, 230, 239);
+
+}  
+
+.small {
+ font-size: 0.875rem;
+ opacity: 0.85;
+}
