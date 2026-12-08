@@ -1,0 +1,32 @@
+.productscard {
+    display: grid;
+    color: blue;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    list-style: none;
+    padding: 20px;
+}
+
+.productscard li {
+    border: 1px solid #1703cc;
+    border-radius: 20px;
+    padding: 15px;
+    text-align: center;
+}
+
+.productsImages {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+    
+}
+.productscard a {
+    text-decoration: none;
+    
+}
+.title{
+    color: blue;
+
+}
