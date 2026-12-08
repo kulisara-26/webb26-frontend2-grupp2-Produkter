@@ -1,6 +1,7 @@
 
 import { useState } from "react";
 import styles from "./Search.module.css";
+import Card from "../components/Card";
 
 function Search() {
   const [query, setQuery] = useState("");
@@ -110,20 +111,7 @@ function Search() {
         <p>Inga resultat hittades.</p>
       )}
 
-      <div className={styles.productGrid}>
-        {products.map(product => (
-          <article className={styles.productCard} key={product.id}>
-            <img
-              src={product.thumbnail}
-              alt={product.title}
-            />
-
-            <h2>{product.title}</h2>
-
-            <p>{product.price} USD</p>
-          </article>
-        ))}
-      </div>
+    <Card products={products} />
 
     </section>
   );
