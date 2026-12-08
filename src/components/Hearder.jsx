@@ -4,13 +4,14 @@ import styles from "./Hearder.module.css";
 function Hearder(){
     return(
     <header className={styles.header}>
-        <div className={styles.inner}>
-        <NavLink to ="/" className={styles.logo}>TKSO Shop</NavLink>
+        
+        <NavLink to ="/" className={styles.logo}>TKSO ShoP</NavLink>
+        <div>
         <nav>
-            <NavLink to ="/"className={styles.home}>Home</NavLink>
-            <NavLink to ="/products"className={styles.produkt}>Produkter</NavLink>
-            <NavLink to ="/search"className={styles.sok}>Sök-Produkt</NavLink>
-            <NavLink to = "/favorites"className={styles.favorites}>Favorites  </NavLink>
+            <NavLink to ="/" end className={({isActive}) => isActive? styles.active : styles.link}> Hem</NavLink>
+            <NavLink to ="/products" className={({isActive}) => isActive? styles.active : styles.link}> Produkter</NavLink>
+            <NavLink to ="/search" className={({isActive}) => isActive? styles.active : styles.link}> Sök-Produkt</NavLink>
+            <NavLink to = "/favorites" className={({isActive}) => isActive? styles.active : styles.link}> Favoriter  </NavLink>
         </nav>
         </div>
         </header>

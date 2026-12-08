@@ -1,32 +1,24 @@
-.productscard {
-    display: grid;
-    color: blue;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 20px;
-    list-style: none;
-    padding: 20px;
+.title {
+    color: #130292;
+    font-size: 40px;
+    margin-top: 15px;
 }
 
-.productscard li {
-    border: 1px solid #1703cc;
-    border-radius: 20px;
-    padding: 15px;
+.para {
+    color: #1b03cd;
+    font-size: 20px;
     text-align: center;
+    line-height: 1.6;
+    margin: 20px auto;
 }
-
-.productsImages {
-    width: 150px;
-    height: 150px;
-    object-fit: contain;
-    display: block;
-    margin: 0 auto;
-    
+@media (max-width: 600px) {
+.title {
+    color: #130292;
+    font-size: 20px;
+    margin-top: 15px;
 }
-.productscard a {
-    text-decoration: none;
-    
-}
-.title{
-    color: blue;
-
-}
+.para {
+   
+    font-size: 15px;
+}}
+   

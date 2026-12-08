@@ -2,60 +2,61 @@
     background-color: rgb(232, 197, 197)
 }
 .header {
+    width: 100%;
     background-color: rgb(202, 230, 239);
     padding: 20px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
 }
-
 .header nav {
     display: flex;
-    justify-content: center;
-    gap: 30px;
+    align-items: center;
+    gap: 15px;
+    background-color: rgb(202, 230, 239);
+}
+.logo {
+ font-size: 50px;
+ font-weight: 900;
+ color: var(--color-primary);
+ text-decoration: none;
+ justify-content: left;
+ align-items: left;
+ background-color: rgb(202, 230, 239);
+}
+.link {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+.link:hover {
     background-color: rgb(202, 230, 239);
 }
 
-.header a {
+.active {
+    background-color: rgb(202, 230, 239);
+    color: #2f03e0;
+    padding: 10px 15px;
+    border-radius: 6px;
     text-decoration: none;
-    color: rgb(31, 5, 158);
-    font-size: 18px;
-}
-
-.header a.active {
-    color: red;
     font-weight: bold;
 }
 
-.logo {
- font-size: 2 rem;
- font-weight: 800;
- color: var(--color-primary);
- text-decoration: none;
- background-color: rgb(202, 230, 239);
-}
-.home{
-     background-color: rgb(202, 230, 239);
-}
-.sok{
-     background-color: rgb(202, 230, 239);
-}
-.produkt{
-     background-color: rgb(202, 230, 239);
-}
-.favorites{
-     background-color: rgb(202, 230, 239);
-}
-.nav {
- display: flexblok;
- align-items: center;
- gap: 24px;
- background-color: rgb(202, 230, 239);
-}
-.inner {
- max-width: 1200px;
- margin: 0 auto;
- padding: 16px 24px;
- display: flex;
- align-items: center;
- justify-content: space-between;
- gap: 24px;
- background-color: rgb(202, 230, 239);
-}
+@media (max-width: 600px) {
+
+    .logo {
+        font-size: 30px;
+    }
+.header nav {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    display: flex;
+    align-items: center;
+    font-size: 12px;
+   
+  
+}}
