@@ -1,61 +1,108 @@
-*{
-    background-color: rgb(232, 197, 197)
-}
+
 .header {
+    width: 100%;
     background-color: rgb(202, 230, 239);
     padding: 20px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
 }
-
 .header nav {
     display: flex;
-    justify-content: center;
-    gap: 30px;
+    align-items: center;
+    gap: 15px;
     background-color: rgb(202, 230, 239);
 }
-
-.header a {
+.logo {
+ font-size: 50px;
+ font-weight: 900;
+ color: var(--color-primary);
+ text-decoration: none;
+ justify-content: left;
+ align-items: left;
+ 
+}
+.link {
+    color: black;
     text-decoration: none;
-    color: rgb(31, 5, 158);
-    font-size: 18px;
+    padding: 10px 15px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+.link:hover {
+color: yellow;
 }
 
-.header a.active {
-    color: red;
+.active {
+    background-color: rgb(241, 245, 242);
+    color: #2f03e0;
+    padding: 10px 15px;
+    text-decoration: none;
     font-weight: bold;
 }
 
-.logo {
- font-size: 2 rem;
- font-weight: 800;
- color: var(--color-primary);
- text-decoration: none;
- background-color: rgb(202, 230, 239);
+@media (max-width: 600px) {
+
+    .logo {
+        font-size: 15px;
+    }
+.header nav {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    display: flex;
+    align-items: center;
+    font-size: 8px;
 }
-.home{
-     background-color: rgb(202, 230, 239);
+.themeButton {
+    padding: 7px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 3px;
 }
-.sok{
-     background-color: rgb(202, 230, 239);
 }
-.produkt{
-     background-color: rgb(202, 230, 239);
+.themeButton {
+    background-color: white;
+    color: #244b3c;
+    border: none;
+    padding: 15px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-left: 15px;
 }
-.favorites{
-     background-color: rgb(202, 230, 239);
+
+/* Dark mode för Header */
+:global(.dark-theme) .header {
+    background-color: #111111;
 }
-.nav {
- display: flexblok;
- align-items: center;
- gap: 24px;
- background-color: rgb(202, 230, 239);
+
+:global(.dark-theme) .header nav {
+    background-color: #111111;
 }
-.inner {
- max-width: 1200px;
- margin: 0 auto;
- padding: 16px 24px;
- display: flex;
- align-items: center;
- justify-content: space-between;
- gap: 24px;
- background-color: rgb(202, 230, 239);
+
+:global(.dark-theme) .logo {
+    background-color: #111111;
+    color: white;
 }
+
+:global(.dark-theme) .active {
+
+    color: rgb(12, 12, 12);
+}
+
+:global(.dark-theme) .link {
+    background-color: #111111;
+    color: white;
+}
+:global(.dark-theme) .link:hover {
+    
+    color: yellow;
+}
+:global(.dark-theme) .themeButton {
+    background-color: #0e0e0e;
+    color: white;
+}
+

@@ -1,16 +1,17 @@
 import './App.css'
 import { Routes, Route} from "react-router-dom";
-
 import Footer from "./components/Footer";
-
 import Hearder from "./components/Hearder";
 import Home from "./pages/Home";
+import  { useContext } from "react";
+import { ThemeContext } from "./context/ThemeContext";
 
 
 function App() {
-  
+    const { theme }= useContext(ThemeContext);
   return (
     <>
+    <div className={theme === "dark"? "dark-theme" : "light-theme"}>
     <Hearder/>
     <main>
       <Routes>
@@ -21,9 +22,10 @@ function App() {
     
     </Routes>
     </main> 
-      
      <Footer />
+     </div>
     </>
+
   )
 }
 
