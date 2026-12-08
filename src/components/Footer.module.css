@@ -1,26 +1,26 @@
-
 .footer {
-  background-color: #5B1F35;
-  color: #FFFFFF;
-  text-align: center;
-  padding: 28px 20px;
-  border-top: 3px solid #C6A15B;
-  width: 100%;
-  margin-top: auto;
+ 
+ color: rgb(31, 5, 158);
+ text-align: center;
+ padding: 32px 24px;
+ background-color: rgb(202, 230, 239);
+ padding: 20px;
 }
 
 .footer p {
-  background-color: transparent;
-  margin: 0 0 8px;
-  font-size: 15px;
+ margin: 0 0 8px;
 }
 
 .footer a {
-  color: #C6A15B;
-  text-decoration: none;
+ color: #fff;
 }
 
-.footer .small {
-  color: #F1E8DC;
-  font-size: 13px;
+
+.small {
+ font-size: 0.875rem;
+ opacity: 0.85;
+}
+:global(.dark-theme) .footer {
+    background-color: #111111;
+    color: white;
 }
