@@ -36,11 +36,10 @@
     text-decoration: none;
     color: blue;
 }
-.title{
+.para{
     color: blue;
     font-size: 18px;
-    background-color: rgb(250, 247, 247);
-}
+   }
 /* Surfplatta */
 @media (max-width: 900px) {
     .productscard {

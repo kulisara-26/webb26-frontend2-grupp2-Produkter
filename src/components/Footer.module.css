@@ -14,12 +14,13 @@
 .footer a {
  color: #fff;
 }
-p{
-  background-color:  rgb(202, 230, 239);
 
-}  
 
 .small {
  font-size: 0.875rem;
  opacity: 0.85;
+}
+:global(.dark-theme) .footer {
+    background-color: #111111;
+    color: white;
 }

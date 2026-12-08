@@ -1,6 +1,4 @@
-*{
-    background-color: rgb(232, 197, 197)
-}
+
 .header {
     width: 100%;
     background-color: rgb(202, 230, 239);
@@ -23,24 +21,23 @@
  text-decoration: none;
  justify-content: left;
  align-items: left;
- background-color: rgb(202, 230, 239);
+ 
 }
 .link {
-    color: white;
+    color: black;
     text-decoration: none;
     padding: 10px 15px;
     border-radius: 6px;
     transition: 0.3s;
 }
 .link:hover {
-    background-color: rgb(202, 230, 239);
+color: yellow;
 }
 
 .active {
-    background-color: rgb(202, 230, 239);
+    background-color: rgb(241, 245, 242);
     color: #2f03e0;
     padding: 10px 15px;
-    border-radius: 6px;
     text-decoration: none;
     font-weight: bold;
 }
@@ -48,15 +45,64 @@
 @media (max-width: 600px) {
 
     .logo {
-        font-size: 30px;
+        font-size: 15px;
     }
 .header nav {
     display: flex;
     align-items: center;
-    gap: 5px;
+    gap: 3px;
     display: flex;
     align-items: center;
-    font-size: 12px;
-   
-  
-}}
+    font-size: 8px;
+}
+.themeButton {
+    padding: 7px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 3px;
+}
+}
+.themeButton {
+    background-color: white;
+    color: #244b3c;
+    border: none;
+    padding: 15px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-left: 15px;
+}
+
+/* Dark mode för Header */
+:global(.dark-theme) .header {
+    background-color: #111111;
+}
+
+:global(.dark-theme) .header nav {
+    background-color: #111111;
+}
+
+:global(.dark-theme) .logo {
+    background-color: #111111;
+    color: white;
+}
+
+:global(.dark-theme) .active {
+
+    color: rgb(12, 12, 12);
+}
+
+:global(.dark-theme) .link {
+    background-color: #111111;
+    color: white;
+}
+:global(.dark-theme) .link:hover {
+    
+    color: yellow;
+}
+:global(.dark-theme) .themeButton {
+    background-color: #0e0e0e;
+    color: white;
+}
+

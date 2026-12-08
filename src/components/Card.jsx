@@ -12,7 +12,9 @@ function Card ({products = []}){
                                  alt={product.title}
                                  className={styles.productsImages} />
             
-                            <p className={styles.title}>{product.title}</p>
+                            <p className={styles.para}>{product.title}</p>
+                             <p className={styles.para}>{product.price} $</p>
+
                             </NavLink>
             
                         </li>
