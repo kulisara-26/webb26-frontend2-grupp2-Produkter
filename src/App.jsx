@@ -6,7 +6,7 @@ import Footer from "./components/Footer";
 import Hearder from "./components/Hearder";
 import Home from "./pages/Home";
 
-import MinSamling from "./MinSamling";
+import MinSamling from "./pages/MinSamling";
 function App() {
   
   return (
