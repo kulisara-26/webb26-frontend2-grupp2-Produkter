@@ -1,0 +1,22 @@
+.error{
+    color: black;
+    font-size: 60px;
+    background-color:white;
+    font-weight: bold;
+   
+}
+.errorsms{
+    color:black;
+    font-size:50px;
+    font-weight: bold;
+     margin: 0;
+}
+:global(.dark-theme) .error {
+    background-color:   #1e1e1e;
+    color:white;
+}
+:global(.dark-theme) .errorsms {
+    
+   background-color:  #1e1e1e;
+    color: white;
+}
