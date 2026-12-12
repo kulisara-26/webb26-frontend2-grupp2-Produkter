@@ -4,10 +4,8 @@ export const ThemeContext = createContext(null);
 
 export function ThemeProvider({children}) {
     
-    const[theme, setTheme] = useState(()=> {
-        const savedTheme = localStorage.getItem("theme");
-        return savedTheme || "light";
-    });
+    const[theme, setTheme] = useState(()=> localStorage.getItem("theme") || "light"
+);
     
     function toggleTheme(){
         setTheme((currentTheme)=>

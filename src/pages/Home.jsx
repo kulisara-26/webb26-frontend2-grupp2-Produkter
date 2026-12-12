@@ -2,10 +2,11 @@ import { useEffect,useState } from 'react';
 import { NavLink } from "react-router-dom";
 import styles from "./Home.module.css";
 import Card from "../components/Card";
+import Errormessage from "./Notfound";
 
 function Home(){
     const [products, setProducts] = useState([]);
-    const [error, setError] = useState(false);
+    const [error, setError] = useState(null);
     const [loading, setLoading] = useState(true);
 
     useEffect(()=> {
@@ -18,19 +19,22 @@ function Home(){
     })
         .then(data => {
         setProducts(data.products)
-        setError(false)
     })
     .catch(error => {
-        setError(true);
+        setError(error.message);
+    })
+    .finally(() =>{
+        setLoading(false);
     });
 },[]); 
-    
+    if (loading){
+        return<p>Laddar....</p>
+    }
     if (error){
         return <Errormessage message={error}/>;
     }
-    if (!products){
-        return<p> Laddar...</p>;  
-    }
+   
+
     return(
         <main>
         <br/>
@@ -39,7 +43,8 @@ function Home(){
           <br/>  Här hittar du alla produkter för man, kvinna och ett stort utbud av doft och funktion. Handla online för bäst pris.</h2>
         
         <h3 className={styles.para1}>Alla produkter </h3>
-            <Card  products={products}/>
+            {products.length > 0 ? (<Card  products={products} />)
+            :(<Errormessage message={error}/>) }
         
         </main>
     )

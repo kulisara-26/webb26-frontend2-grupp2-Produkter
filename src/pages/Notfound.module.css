@@ -2,14 +2,21 @@
     color: black;
     font-size: 60px;
     background-color:white;
-    font-weight: bold;
-   
+    font-weight: bold; 
 }
 .errorsms{
     color:black;
     font-size:50px;
     font-weight: bold;
      margin: 0;
+}
+@media (max-width: 600px) {
+    .error{
+         font-size: 40px;
+}
+.errorsms{
+    font-size:30px;
+}
 }
 :global(.dark-theme) .error {
     background-color:   #1e1e1e;
@@ -19,4 +26,5 @@
     
    background-color:  #1e1e1e;
     color: white;
+
 }

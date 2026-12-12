@@ -1,6 +1,6 @@
 import styles from "./Notfound.module.css";
 
-function Errormessage (notfound){
+function Errormessage ({message}){
     return(
         <>
         
@@ -10,7 +10,7 @@ function Errormessage (notfound){
         <br/>
         <br/>
         <h1 className={styles.error}>Not Found sidan!</h1>
-        <h2 className={styles.errorsms}>Sidan kunde inte hittas</h2>
+        <h2 className={styles.errorsms}>Sidan kunde inte hittas produkt</h2>
         <br/>
         <br/>
         <br/>

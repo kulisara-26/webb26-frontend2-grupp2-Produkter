@@ -18,7 +18,7 @@ function Hearder(){
             <NavLink to = "/favorites" className={({isActive}) => isActive? styles.active : styles.link}> Favoriter  </NavLink>
             
             <button className= {styles.themebutton}onClick={toggleTheme}>
-                {theme === "light" ? "Dark mode" : "Light mode"}
+                {theme === "light" ? "Mörk mode" : "Ljus mode"}
             </button>
        </nav>
         </div>
