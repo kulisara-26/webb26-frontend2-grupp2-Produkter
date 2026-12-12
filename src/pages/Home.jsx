@@ -6,7 +6,7 @@ import Errormessage from "./Notfound";
 
 function Home(){
     const [products, setProducts] = useState([]);
-    const [error, setError] = useState(false);
+    const [error, setError] = useState(null);
     const [loading, setLoading] = useState(true);
 
     useEffect(()=> {
