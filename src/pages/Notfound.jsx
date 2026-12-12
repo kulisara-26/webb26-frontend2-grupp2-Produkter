@@ -1,6 +1,6 @@
 import styles from "./Notfound.module.css";
 
-function Errormessage (notfound){
+function Errormessage ({message}){
     return(
         <>
         
