@@ -3,6 +3,7 @@ import { useState } from "react";
 import styles from "./Search.module.css";
 import Card from "../components/Card";
 
+
 function Search() {
   const [query, setQuery] = useState("");
   const [products, setProducts] = useState([]);
