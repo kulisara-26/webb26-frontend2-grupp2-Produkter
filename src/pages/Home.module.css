@@ -1,16 +1,23 @@
 .title {
-    color: #130292;
-    font-size: 40px;
+    color: #1b03cd;
+    font-size: 30px;
     margin-top: 15px;
 }
 
 .para {
     color: #1b03cd;
-    font-size: 20px;
+    font-size: 18px;
     text-align: center;
-    line-height: 1.6;
+    line-height: 1.4;
     margin: 20px auto;
 }
+.para1{
+    color: #1b03cd;
+    font-size: 22px;
+    text-align: center;
+    
+}
+
 @media (max-width: 600px) {
 .title {
     
