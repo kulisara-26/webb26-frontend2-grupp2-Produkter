@@ -10,7 +10,7 @@ function Home(){
     const [loading, setLoading] = useState(true);
 
     useEffect(()=> {
-         fetch("https://dummyjson.com/products")
+         fetch("https://dummyjson.com/products?limit=0")
         .then(res =>{
             if (!res.ok){
                  throw new Error("Kunde inte hämta produkterna. Försök igen senare.");
@@ -44,9 +44,9 @@ function Home(){
         
         <h3 className={styles.para1}>Alla produkter </h3>
             {products.length > 0 ? (<Card  products={products} />)
-            :(<Errormessage message={error}/>) }
+            :(<p>Inga produkter hittades.</p>) }
         
-        </main>
+                 </main>
     )
 }
 export default Home;

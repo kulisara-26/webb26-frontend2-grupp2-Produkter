@@ -36,9 +36,21 @@
     text-decoration: none;
     color: blue;
 }
+.paraBrand{
+    color: blue;
+    font-size: 18px;
+    text-align: center;
+    font-weight: bold;
+   }
 .parag{
     color: blue;
     font-size: 18px;
+    text-align: left;
+   }
+   .paraPrice{
+    color: blue;
+    font-size: 18px;
+    text-align: right;
    }
 /* Surfplatta */
 @media (max-width: 900px) {
