@@ -71,3 +71,11 @@
     background-color: white;
     color:#111111;
 }
+:global(.dark-theme) .paraBrand {
+    background-color: white;
+    color:#111111;
+}
+:global(.dark-theme) .paraPrice {
+    background-color: white;
+    color:#111111;
+}
