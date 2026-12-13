@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import styles from "./Search.module.css";
 import Card from "../components/Card";
@@ -109,10 +108,12 @@ function Search() {
       {loading && <p>Laddar produkter...</p>}
 
       {searched && products.length === 0 && (
-        <p>Inga resultat hittades.</p>
+        <p role="status">Inga produkter hittades.</p>
       )}
 
-    <Card products={products} />
+      {products.length > 0 && (
+        <Card products={products} />
+      )}
 
     </section>
   );
