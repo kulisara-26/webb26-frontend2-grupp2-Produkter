@@ -1,8 +1,7 @@
 import { useEffect,useState } from 'react';
-import { NavLink } from "react-router-dom";
 import styles from "./Home.module.css";
 import Card from "../components/Card";
-import Errormessage from "./Notfound";
+
 
 function Home(){
     const [products, setProducts] = useState([]);
@@ -28,10 +27,10 @@ function Home(){
     });
 },[]); 
     if (loading){
-        return<p>Laddar....</p>
+        return<p>Laddar produkter....</p>
     }
     if (error){
-        return <Errormessage message={error}/>;
+        return <p role="alert">{error}</p>;
     }
    
 
@@ -46,7 +45,7 @@ function Home(){
             {products.length > 0 ? (<Card  products={products} />)
             :(<p>Inga produkter hittades.</p>) }
         
-                 </main>
+    </main>
     )
 }
 export default Home;

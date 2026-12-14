@@ -15,7 +15,6 @@ function Card ({products = []}){
                            
                             <p className={styles.paraBrand}>{product.brand}</p>
                             <p className={styles.parag}>{product.title}</p>
-                             <p className={styles.parag}>{product.tags}</p>
                             <p className={styles.paraPrice}>{product.price} $</p>
                             
                             </NavLink>
