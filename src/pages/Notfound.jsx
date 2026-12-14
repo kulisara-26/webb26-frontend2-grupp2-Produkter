@@ -22,4 +22,4 @@ function Notfound (){
         </>
     )
 }
-export default Errormessage;
+export default Notfound;

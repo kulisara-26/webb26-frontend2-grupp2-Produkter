@@ -1,10 +1,6 @@
 import { useEffect,useState } from 'react';
 import styles from "./Home.module.css";
 import Card from "../components/Card";
-<<<<<<< Updated upstream
-
-=======
->>>>>>> Stashed changes
 
 function Home(){
     const [products, setProducts] = useState([]);
