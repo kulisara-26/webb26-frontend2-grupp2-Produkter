@@ -19,7 +19,7 @@ function isFavorite(id) {
 }
 
 return(
-    <FavoritesContext.Provider value= {{favorite, addFavorite, removeFavorite, isFavorite}}>
+    <FavoritesContext.Provider value= {{addFavorite, removeFavorite, isFavorite}}>
         {children}
     </FavoritesContext.Provider>)
     }
