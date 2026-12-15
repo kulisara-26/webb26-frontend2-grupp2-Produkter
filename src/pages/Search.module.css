@@ -138,5 +138,12 @@
 }
 
 .dark .productCard img {
-  background: #333;
+  background-color: #333;
+}
+.dark .serachForm input {
+    background-color: #333;
+}
+.dark .searchForm button{
+  background-color:white;
+  color: black;
 }
