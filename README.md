@@ -1,3 +1,61 @@
+TKSO Shop 🛍️
+1. Om projektet
+TKSO Shop är en webbshop byggd med React och Vite. I webbshoppen kan användaren utforska produkter, söka efter produkter, visa produktdetaljer och lägga till produkter i en favoritlista.
+Projektet använder DummyJSON API för att hämta produktinformation.
+API: https://dummyjson.com/products
+2. En person skapar installation och start av projektet
+-Steg 1 – Skapa en projektmapp
+-Steg 2 - Öppna VS-code och öppna terminal
+-Steg 3 - Starta ett nytt React Projekt
+npm create vite@latest .
+React -> Javascript + ReactCompiler -> ESLint -> Yes 
+npm install react-router-dom@6.3 
+npm run dev  för att öppna sedan adressen som visas i terminalen, vanligtvis:   http://localhost:5173
+-Steg 4 -Skapa header och foot components. 
+-Steg 5 -Skapa ett gemensamt repo på GitHub och  bjuder in övriga som collaborators.
+-Steg 6 -Gruppmedlemmar kopiera URL från Github:
+Öppna View och gå till Command palette..
+väljer clone
+Öppna terminalen.
+Kör npm install.
+Kör npm run dev.
+3. Gruppmedlemmar och roller
+Gruppmedlem
+Roll 1 kulisara raksawong
+Startsida och produktlista
+Roll 2 Salma
+Produktsida och produktdetaljer
+Roll 3 Ola
+Sökfunktion
+Roll 4 Tugce
+Favoriter
+
+4. Komponent Kontrakt
+Card
+Card är en återanvändbar komponent som visar produkter från API:et. Komponenten används på flera sidor, exempelvis startsidan och söksidan.
+Prop:
+ en array med produkter som skickas från den komponent som använder Card. Om ingen array skickas används en tom array som standardvärde.
+Card visar följande produktinformation:
+- Produktbild
+- Varumärke
+- Produktnamn
+- Pris
+Varje produkt har en unik key baserad på produktens ID.
+När användaren klickar på en produkt navigeras användaren till produktens detaljsida via React Router (NavLink).
+<Card products={products} />
+
+ Favoriter
+
+5. Uppfyllda krav – G och VG
+Roll 1 kulisara har uppfyllt.
+G kraven: Branch : feature/startsida
+Jag har arbetat med att utveckla startsidan(home.jsx) och hämta produktinformation från DummyJSON API. Jag har även skapat en återanvändbar Card-komponent(Card.jsx) som visar produktbild, varumärke, produktnamn och pris.
+När användaren klickar på ett produktkort navigeras användaren till produktens detaljsida. Jag har också arbetat med en gemensam Header med navigation via NavLink, där den aktiva sidan markeras.
+Startsidan visar även ett laddningsmeddelande medan produkterna hämtas och ett felmeddelande om hämtningen misslyckades.  Jag ska även skapa en 404-sida (Notfound.jsx) för adresser som inte finns.
+VG kraven:  
+Jag har implementerat ett mörkt läge (Dark Theme) med en egen ThemeContext och ThemeProvider.
+Användaren kan byta mellan ljust och mörkt läge med en knapp i Header. Temat påverkar hela applikationen och det valda temat sparas i localStorage, så att inställningen finns kvar även efter att sidan laddas om.
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.

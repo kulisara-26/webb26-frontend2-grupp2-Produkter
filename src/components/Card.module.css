@@ -68,14 +68,15 @@
 }
 /* Dark mode för produktcard */
 :global(.dark-theme) .parag {
-    background-color: white;
-    color:#111111;
+    background-color:black;
+    color:white;
 }
 :global(.dark-theme) .paraBrand {
-    background-color: white;
-    color:#111111;
+     background-color:black;
+    color:white;
 }
+
 :global(.dark-theme) .paraPrice {
-    background-color: white;
-    color:#111111;
+    background-color:black;
+    color:white;
 }
