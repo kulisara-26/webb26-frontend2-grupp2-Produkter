@@ -36,9 +36,21 @@
     text-decoration: none;
     color: blue;
 }
-.para{
+.paraBrand{
     color: blue;
     font-size: 18px;
+    text-align: center;
+    font-weight: bold;
+   }
+.parag{
+    color: blue;
+    font-size: 18px;
+    text-align: left;
+   }
+   .paraPrice{
+    color: blue;
+    font-size: 18px;
+    text-align: right;
    }
 /* Surfplatta */
 @media (max-width: 900px) {
@@ -53,4 +65,9 @@
         grid-template-columns: 1fr;
         padding: 15px;
     }
+}
+/* Dark mode för produktcard */
+:global(.dark-theme) .parag {
+    background-color: white;
+    color:#111111;
 }
