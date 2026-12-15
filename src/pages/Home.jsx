@@ -5,20 +5,39 @@ import Card from "../components/Card";
 
 function Home(){
     const [products, setProducts] = useState([]);
-    
+    const [error, setError] = useState(false);
     useEffect(()=> {
          fetch("https://dummyjson.com/products")
-        .then((res) => res.json())
-        .then((data) => setProducts(data.products));
-        
-},[])  
+        .then(res =>{
+            if (!res.ok){
+                 throw new Error("Produkten hittades inte");
+        } 
+        return res.json();
+    })
+        .then(data => {
+        setProducts(data.products)
+        setError(false)
+    })
+    .catch(error => {
+        setError(true);
+    });
+},[]); 
     
+    if (error){
+        return <p>notfound</p>;
+
+    }
+    if (!products){
+        return<p>Laddar....</p>;
+    }
     return(
         <main>
         
-        <h1 className={styles.title}>Allt du behöver i våra TKSO Shop</h1>
-       
-        <Card  products={products}/>
+        <h1 className={styles.title}>Välkommen till TKSO Shop</h1>
+           <h2 className={styles.para}> Det finns en mängder med produkte för kroppvård,groceries, beauty furniture,frukter och fragrances.
+            Här hittar du alla produkter för man, kvinna och ett stort utbud av doft och funktion. Handla online för bäst pris.</h2>
+    
+            <Card  products={products}/>
         
         </main>
     )

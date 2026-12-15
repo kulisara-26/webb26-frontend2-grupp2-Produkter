@@ -1,20 +1,29 @@
 import { NavLink } from "react-router-dom";
 import styles from "./Hearder.module.css";
-
+import { useContext } from "react";
+import {ThemeContext} from "../context/ThemeContext";
 function Hearder(){
+    const{theme, toggleTheme} = useContext(ThemeContext);
+   
     return(
+        <>
     <header className={styles.header}>
-        <div className={styles.inner}>
-        <NavLink to ="/" className={styles.logo}>TKSO Shop</NavLink>
+        
+        <NavLink to ="/" className={styles.logo}>TKSO ShoP</NavLink>
+        <div>
         <nav>
-            <NavLink to ="/"className={styles.home}>Home</NavLink>
-            <NavLink to ="/products"className={styles.produkt}>Produkter</NavLink>
-            <NavLink to ="/search"className={styles.sok}>Sök-Produkt</NavLink>
-            <NavLink to = "/favorites"className={styles.favorites}>Favorites  </NavLink>
-        </nav>
+            <NavLink to ="/" end className={({isActive}) => isActive? styles.active : styles.link}> Hem</NavLink>
+            <NavLink to ="/products" className={({isActive}) => isActive? styles.active : styles.link}> Produkter</NavLink>
+            <NavLink to ="/search" className={({isActive}) => isActive? styles.active : styles.link}> Sök-Produkt</NavLink>
+            <NavLink to = "/favorites" className={({isActive}) => isActive? styles.active : styles.link}> Favoriter  </NavLink>
+            
+            <button className= {styles.thembutton}onClick={toggleTheme}>
+                {theme === "light" ? "Dark mode" : "Light mode"}
+            </button>
+       </nav>
         </div>
         </header>
-    
+    </>
  )   
 }
 export default Hearder;

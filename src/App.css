@@ -182,3 +182,43 @@
     border-right-color: var(--border);
   }
 }
+/* Ljust tema */
+.light-theme {
+    background-color: #ffffff;
+    color: #244b3c;
+    min-height: 100vh;
+    transition: all 0.3s ease;
+}
+
+/* Mörkt tema */
+.dark-theme {
+    background-color: #1e1e1e;
+    color: #ffffff;
+    min-height: 100vh;
+    transition: all 0.3s ease;
+}
+
+/* Rubriker i mörkt tema */
+.dark-theme h1,
+.dark-theme h2,
+.dark-theme h3,
+.dark-theme p,
+.dark-theme a {
+    color: #ffffff;
+}
+.dark-theme {
+    background-color: #1e1e1e;
+    color: white;
+    min-height: 100vh;
+}
+
+.dark-theme main {
+    background-color: #1e1e1e;
+    color: white;
+}
+
+.dark-theme header,
+.dark-theme footer {
+    background-color: #111111;
+    color: white;
+}
