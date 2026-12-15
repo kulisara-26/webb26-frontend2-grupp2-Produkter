@@ -98,3 +98,45 @@
   opacity: 0.6;
   cursor: wait;
 }
+/* DARK THEME */
+
+.dark {
+  background: #222;
+  color: white;
+}
+
+.dark h1,
+.dark h3 {
+  color: white;
+}
+
+.dark .searchForm input {
+  background: #333;
+  color: white;
+}
+
+.dark .searchForm input::placeholder {
+  color: #ccc;
+}
+
+.dark .history button {
+  background: #333;
+  color: white;
+}
+
+.dark .history button:hover {
+  background: #444;
+}
+
+.dark .productCard {
+  background: #333;
+}
+
+.dark .productCard h2,
+.dark .productCard p {
+  color: white;
+}
+
+.dark .productCard img {
+  background: #333;
+}
