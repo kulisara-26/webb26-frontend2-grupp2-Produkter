@@ -4,7 +4,6 @@ import Footer from "./components/Footer";
 import Hearder from "./components/Hearder";
 import Home from "./pages/Home";
 import MinSamling from "./pages/MinSamling";
-import Notfound from "./pages/Notfound";
 
 function App() {
   const [favorites, setFavorites] = useState([
@@ -24,8 +23,8 @@ function App() {
       <main>
         <Routes>
           <Route path="/" element={<Home />} />
-          <Route path="/products" element={<h1></h1>} />
-          <Route path="/search" element={<h1></h1>} />
+          <Route path="/products" element={<h1>Produkter</h1>} />
+          <Route path="/search" element={<h1>Sök</h1>} />
           <Route
             path="/favorites"
             element={
@@ -35,7 +34,7 @@ function App() {
               />
             }
           />
-          <Route path="*" element={<Notfound />} />
+          <Route path="*" element={<h1>404 - Sidan hittades inte</h1>} />
         </Routes>
       </main>
       <Footer />

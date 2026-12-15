@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import Card from "../components/Card";
+import styles from "./MinSamling.module.css";
 
 function MinSamling({ favorites = [], setFavorites }) {
   const [selectedId, setSelectedId] = useState(
@@ -51,26 +52,31 @@ function MinSamling({ favorites = [], setFavorites }) {
   }
 
   return (
-    <section>
-      <h1>Min samling</h1>
+    <section className={styles.page}>
+      <h1 className={styles.heading}>Min samling</h1>
 
       {favorites.length === 0 ? (
-        <div>
+        <div className={styles.emptyState}>
           <p>Du har inga favoriter än.</p>
-          <Link to="/">Tillbaka till översikten</Link>
+          <Link className={styles.emptyLink} to="/">
+            Tillbaka till översikten
+          </Link>
         </div>
       ) : (
         <>
           <Card products={favorites} />
 
-          <div>
-            <h2>Anteckning och betyg</h2>
+          <div className={styles.formSection}>
+            <h2 className={styles.subHeading}>Anteckning och betyg</h2>
 
             <form onSubmit={handleAddNoteAndRating}>
-              <div>
-                <label htmlFor="productSelect">Välj favoritprodukt:</label>
+              <div className={styles.fieldGroup}>
+                <label className={styles.label} htmlFor="productSelect">
+                  Välj favoritprodukt:
+                </label>
                 <select
                   id="productSelect"
+                  className={styles.select}
                   value={selectedId || favorites[0].id}
                   onChange={(e) => setSelectedId(e.target.value)}
                 >
@@ -82,10 +88,13 @@ function MinSamling({ favorites = [], setFavorites }) {
                 </select>
               </div>
 
-              <div>
-                <label htmlFor="noteInput">Anteckning:</label>
+              <div className={styles.fieldGroup}>
+                <label className={styles.label} htmlFor="noteInput">
+                  Anteckning:
+                </label>
                 <input
                   id="noteInput"
+                  className={styles.input}
                   type="text"
                   value={note}
                   onChange={(e) => setNote(e.target.value)}
@@ -93,35 +102,49 @@ function MinSamling({ favorites = [], setFavorites }) {
                 />
               </div>
 
-              <div>
-                <label htmlFor="ratingInput">Betyg (1–5):</label>
+              <div className={styles.fieldGroup}>
+                <label className={styles.label} htmlFor="ratingInput">
+                  Betyg (1–5):
+                </label>
                 <input
                   id="ratingInput"
+                  className={styles.input}
                   type="number"
                   min="1"
                   max="5"
                   value={rating}
                   onChange={(e) => setRating(e.target.value)}
-                  placeholder="1–5"
+                  placeholder="1-5"
                 />
               </div>
 
-              {errorMessage && <p>{errorMessage}</p>}
+              {errorMessage && <p className={styles.error}>{errorMessage}</p>}
 
-              <button type="submit">Spara anteckning och betyg</button>
+              <button type="submit" className={styles.submitBtn}>
+                Spara anteckning och betyg
+              </button>
             </form>
           </div>
 
-          <div>
-            <h2>Dina sparade favoriter</h2>
-            <ul>
+          <div className={styles.savedSection}>
+            <h2 className={styles.subHeading}>Dina sparade favoriter</h2>
+            <ul className={styles.savedList}>
               {favorites.map((item) => (
-                <li key={item.id}>
-                  <strong>{item.title}</strong>
-                  {item.rating && <span> — Betyg: {item.rating}/5</span>}
-                  {item.note && <p>Anteckning: {item.note}</p>}
+                <li key={item.id} className={styles.savedItem}>
+                  <div className={styles.itemDetails}>
+                    <strong>{item.title}</strong>
+                    {item.rating && (
+                      <span className={styles.ratingBadge}>
+                        - Betyg: {item.rating}/5
+                      </span>
+                    )}
+                    {item.note && (
+                      <p className={styles.noteText}>Anteckning: {item.note}</p>
+                    )}
+                  </div>
                   <button
                     type="button"
+                    className={styles.removeBtn}
                     onClick={() => handleRemoveFavorite(item.id)}
                   >
                     Ta bort favorit
