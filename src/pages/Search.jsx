@@ -2,7 +2,7 @@ import { useState } from "react";
 import styles from "./Search.module.css";
 import Card from "../components/Card";
 import  { useContext } from "react";
-import { ThemeContext } from "./context/ThemeContext";
+import { ThemeContext } from "../context/ThemeContext";
 
 
 function Search() {
