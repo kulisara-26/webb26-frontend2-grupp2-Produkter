@@ -1,9 +1,12 @@
 import { useState } from "react";
 import styles from "./Search.module.css";
 import Card from "../components/Card";
+import  { useContext } from "react";
+import { ThemeContext } from "./context/ThemeContext";
 
 
 function Search() {
+   const { theme }= useContext(ThemeContext);
   const [query, setQuery] = useState("");
   const [products, setProducts] = useState([]);
   const [loading, setLoading] = useState(false);
@@ -65,7 +68,7 @@ function Search() {
   }
 
   return (
-    <section className={styles.container}>
+    <section className={`${styles.container} ${theme === "dark"? styles.dark : ""} `}>
 
       <h1>Sök produkter</h1>
 
