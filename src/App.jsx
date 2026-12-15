@@ -1,5 +1,5 @@
-import './App.css'
-import { Routes, Route} from "react-router-dom";
+import { useState } from "react";
+import { Route, Routes } from "react-router-dom";
 import Footer from "./components/Footer";
 import Hearder from "./components/Hearder";
 import Home from "./pages/Home";
@@ -40,8 +40,7 @@ function removeFavorite(id){
      <Footer />
      </div>
     </>
-
-  )
+  );
 }
 
-export default App
+export default App;
