@@ -8,7 +8,7 @@ import { FavoritesContext } from "../context/FavoritesContext";
 
 function DetaljVy() {
 
-    const { addFavorite, removeFavorite, isFavorite } = useContext(FavoritesContext);
+    const { favorite, addFavorite, removeFavorite, isFavorite } = useContext(FavoritesContext);
     const { id } = useParams();
     const navigate = useNavigate();
     const [product, setProduct] = useState(null);
