@@ -20,10 +20,14 @@ export const FavoritesProvider = ({ children }) => {
         return favorites.some((product) => product.id === id);
     }
 
-
+    function updateFavorite(id, updates) {
+    setFavorite((prev) =>
+      prev.map((item) => (item.id === id ? { ...item, ...updates } : item))
+    );
   }
 
     return (
-        <FavoritesContext.Provider value={{ favorites, addFavorite, removeFavorite, isFavorite }}>
+        <FavoritesContext.Provider value={{ favorites, addFavorite, removeFavorite, isFavorite, updateFavorite }}>
             {children}
         </FavoritesContext.Provider>)
+}
