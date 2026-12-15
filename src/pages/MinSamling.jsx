@@ -1,9 +1,13 @@
-import { useState } from "react";
+import { useContext, useState } from "react";
 import { Link } from "react-router-dom";
 import Card from "../components/Card";
 import styles from "./MinSamling.module.css";
+import { FavoritesContext } from "../context/FavoritesContext";
 
-function MinSamling({ favorites = [], setFavorites }) {
+function MinSamling() {
+  const { favorite, removeFavorite, updateFavorite } = useContext(FavoritesContext);
+  const favorites = favorite ?? [];
+
   const [selectedId, setSelectedId] = useState(
     favorites[0] ? String(favorites[0].id) : ""
   );
@@ -28,14 +32,9 @@ function MinSamling({ favorites = [], setFavorites }) {
     }
 
     const targetId = selectedId ? Number(selectedId) : favorites[0]?.id;
-
-    setFavorites((prevFavorites) =>
-      prevFavorites.map((item) =>
-        item.id === targetId
-          ? { ...item, note: trimmedNote, rating: numericRating }
-          : item
-      )
-    );
+    if (targetId !== undefined) {
+      updateFavorite(targetId, { note: trimmedNote, rating: numericRating });
+    }
 
     setNote("");
     setRating("");
@@ -44,7 +43,7 @@ function MinSamling({ favorites = [], setFavorites }) {
 
   function handleRemoveFavorite(idToRemove) {
     const updated = favorites.filter((item) => item.id !== idToRemove);
-    setFavorites(updated);
+    removeFavorite(idToRemove);
 
     if (Number(selectedId) === idToRemove) {
       setSelectedId(updated[0] ? String(updated[0].id) : "");
@@ -77,7 +76,7 @@ function MinSamling({ favorites = [], setFavorites }) {
                 <select
                   id="productSelect"
                   className={styles.select}
-                  value={selectedId || favorites[0].id}
+                  value={selectedId || favorites[0]?.id || ""}
                   onChange={(e) => setSelectedId(e.target.value)}
                 >
                   {favorites.map((item) => (
@@ -104,7 +103,7 @@ function MinSamling({ favorites = [], setFavorites }) {
 
               <div className={styles.fieldGroup}>
                 <label className={styles.label} htmlFor="ratingInput">
-                  Betyg (1–5):
+                  Betyg (1-5):
                 </label>
                 <input
                   id="ratingInput"
@@ -135,6 +134,7 @@ function MinSamling({ favorites = [], setFavorites }) {
                     <strong>{item.title}</strong>
                     {item.rating && (
                       <span className={styles.ratingBadge}>
+                        {" "}
                         - Betyg: {item.rating}/5
                       </span>
                     )}
