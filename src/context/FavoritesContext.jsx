@@ -5,6 +5,14 @@ export const FavoritesContext = createContext();
 export const FavoritesProvider = ({ children }) => {
     const [favorites, setFavorite] = useState([]);
 
+  function addFavorite(product) {
+    setFavorite((prev) => {
+      if (prev.some((item) => item.id === product.id)) {
+        return prev;
+      }
+      return [...prev, product];
+    });
+  }
 
     function addFavorite(product) {
         setFavorite((prev) =>
