@@ -1,12 +1,14 @@
 import { useParams, useNavigate } from "react-router-dom";
-import { useEffect, useState } from "react";
+import { useEffect, useState, useContext } from "react";
 import { Link } from "react-router-dom";
 import styles from "./Detaljvy.module.css"
+import { FavoritesContext } from "../context/FavoritesContext";
 
 
 
-function DetaljVy({ favorites, addFavorite, removeFavorite }) {
+function DetaljVy() {
 
+    const { addFavorite, removeFavorite, isFavorite } = useContext(FavoritesContext);
     const { id } = useParams();
     const navigate = useNavigate();
     const [product, setProduct] = useState(null);
@@ -63,7 +65,7 @@ function DetaljVy({ favorites, addFavorite, removeFavorite }) {
 
                 <p><strong>Pris:</strong> {product.price} kr</p>
 
-                {favorites.some((i) => i.id === product.id) ?(
+                {isFavorite(product.id) ?(
                     <button onClick={() => removeFavorite(product.id)}>
                         Ta bort från favoriter 🖤
                     </button>
