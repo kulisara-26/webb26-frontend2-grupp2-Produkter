@@ -6,6 +6,7 @@
 }
 
 .heading {
+   color: #1f01b8;
   text-align: center;
   font-size: 2.25rem;
   font-weight: 700;
@@ -100,7 +101,7 @@
 .error {
   color: #fca5a5;
   background-color: rgba(220, 38, 38, 0.14);
-  border: 1px solid rgba(248, 113, 113, 0.35);
+  border: 1px solid rgba(130, 200, 240, 0.35);
   border-radius: 10px;
   padding: 0.65rem 0.85rem;
   font-size: 0.9rem;
@@ -135,6 +136,7 @@
 .savedSection {
   max-width: 580px;
   margin: 2.75rem auto 0;
+  border-color: rgb(15, 14, 14);
 }
 
 .savedList {
@@ -176,7 +178,8 @@
   border-radius: 999px;
   font-size: 0.82rem;
   font-weight: 600;
-  color: #bfdbfe;
+  background-color: #dbeafe;
+   color: #244b3c;
   background-color: rgba(59, 130, 246, 0.2);
   border: 1px solid rgba(96, 165, 250, 0.35);
 }
@@ -192,7 +195,7 @@
   padding: 0.5rem 0.95rem;
   border: 1px solid rgba(248, 113, 113, 0.35);
   border-radius: 9px;
-  background-color: rgba(220, 38, 38, 0.85);
+  background-color: #2563eb;
   color: #ffffff;
   font-size: 0.86rem;
   font-weight: 600;
@@ -201,6 +204,48 @@
 }
 
 .removeBtn:hover {
-  background-color: #dc2626;
+  background-color: #ea9191;
   transform: translateY(-1px);
+}
+
+/* DARK THEME */
+
+:global(.dark-theme) .heading,
+:global(.dark-theme) .subHeading,
+:global(.dark-theme) .label,
+:global(.dark-theme) .itemDetails,
+:global(.dark-theme) .noteText,
+:global(.dark-theme) .emptyState p {
+  color: white;
+}
+
+/* Formulär */
+:global(.dark-theme) .input,
+:global(.dark-theme) .select {
+  background-color: #333;
+  color: white;
+  border-color: #C6A15B;
+}
+
+:global(.dark-theme) .input::placeholder {
+  color: #ccc;
+}
+
+/* Sparade favoriter */
+:global(.dark-theme) .savedItem {
+  background-color: #333;
+  color: white;
+  border-color: #555;
+}
+
+/* Betyg */
+:global(.dark-theme) .ratingBadge {
+  color: #fff;
+}
+
+/* Formulär och sektioner */
+:global(.dark-theme) .formSection,
+:global(.dark-theme) .emptyState {
+  background-color: #292929;
+  border-color: #555;
 }

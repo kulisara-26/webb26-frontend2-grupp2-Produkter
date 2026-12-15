@@ -1,18 +1,18 @@
 .title {
-    color: #1b03cd;
+    color: #1f01b8;
     font-size: 30px;
     margin-top: 15px;
 }
 
 .para {
-    color: #1b03cd;
+    color: #1f01b8;
     font-size: 18px;
     text-align: center;
     line-height: 1.4;
     margin: 20px auto;
 }
 .para1{
-    color: #1b03cd;
+    color: #1f01b8;
     font-size: 22px;
     text-align: center;
     
@@ -27,3 +27,21 @@
 .para {
     font-size: 12px;
 }}
+/* DARK THEME */
+:global(.dark-theme) .title {
+    color: white;
+}
+
+:global(.dark-theme) .para {
+    color: white;
+}
+
+:global(.dark-theme) .para1 {
+    color: white;
+}
+:global(.light-theme) main {
+    background-color: #F1E8DC;
+    color:  rgb(8, 8, 8);;
+    min-height: 100vh;
+    transition: all 0.3s ease;
+}

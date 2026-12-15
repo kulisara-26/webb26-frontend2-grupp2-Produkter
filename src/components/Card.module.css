@@ -66,17 +66,26 @@
         padding: 15px;
     }
 }
-/* Dark mode för produktcard */
-:global(.dark-theme) .parag {
-    background-color:black;
-    color:white;
-}
-:global(.dark-theme) .paraBrand {
-     background-color:black;
-    color:white;
+/* DARK THEME */
+:global(.dark-theme) .productscard li {
+    background-color: #4d4b4b;
+    color: white;
 }
 
+:global(.dark-theme) .paraBrand,
+:global(.dark-theme) .parag,
 :global(.dark-theme) .paraPrice {
-    background-color:black;
+    color: white;
+}
+
+:global(.dark-theme) .productscard button {
+    background-color: #080808;
     color:white;
+    border-color: #ecebea;
+}
+:global(.light-theme) main {
+    background-color: #F1E8DC;
+    color: #1f01b8;
+    min-height: 100vh;
+    transition: all 0.3s ease;
 }

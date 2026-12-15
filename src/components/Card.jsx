@@ -25,7 +25,7 @@ function Card({ products = [] }) {
 
   return (
     <>
-      <div className={styles.productscard}>
+      <ul className={styles.productscard}>
         {products.map((product) => {
           const saved = isFavorite(product.id);
 
@@ -39,7 +39,7 @@ function Card({ products = [] }) {
                 />
                 <p className={styles.paraBrand}>{product.brand}</p>
                 <p className={styles.parag}>{product.title}</p>
-                <p className={styles.paraPrice}>{product.price} $</p>
+                <p className={styles.paraPrice}>Pris: {product.price} kr</p>
               </NavLink>
 
               <button type="button" onClick={() => handleFavoriteClick(product)}>
@@ -48,7 +48,7 @@ function Card({ products = [] }) {
             </li>
           );
         })}
-      </div>
+      </ul>
     </>
   );
 }
