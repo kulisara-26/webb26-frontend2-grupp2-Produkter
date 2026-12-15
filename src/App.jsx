@@ -1,26 +1,17 @@
-import { useState } from "react";
 import { Route, Routes } from "react-router-dom";
 import Footer from "./components/Footer";
 import Hearder from "./components/Hearder";
 import Home from "./pages/Home";
 import Search from "./pages/Search";
-import  { useContext,useState } from "react";
+import  { useContext } from "react";
 import { ThemeContext } from "./context/ThemeContext";
-import DetaljVy from './pages/Detaljvy';import Notfound from "./pages/Notfound";
+import DetaljVy from './pages/Detaljvy';
+import Notfound from "./pages/Notfound";
 
 
 function App() {
     const { theme }= useContext(ThemeContext);
-    const [favorite, setFavorite] = useState([]);
-
-function addFavorite(product) {
-  setFavorite([...favorite, product]);
-}
-
-function removeFavorite(id){
-  setFavorite(favorite.filter((product) => product.id !== id));
-}
-
+    
 
   return (
     <>
@@ -33,7 +24,7 @@ function removeFavorite(id){
           <Route path="/products" element={<h1></h1>} />
           <Route path="/search" element={<Search />} />
           <Route path="/favorites" element={<h1></h1>} />
-          <Route path="/products/:id" element={<DetaljVy favorites={favorite} addFavorite={addFavorite} removeFavorite={removeFavorite} />} />
+          <Route path="/products/:id" element={<DetaljVy />} />
     
     </Routes>
     </main> 
