@@ -13,13 +13,7 @@ function App() {
     const { theme }= useContext(ThemeContext);
     const [favorite, setFavorite] = useState([]);
 
-function addFavorite(product) {
-  setFavorite([...favorite, product]);
-}
 
-function removeFavorite(id){
-  setFavorite(favorite.filter((product) => product.id !== id));
-}
 
 
   return (
