@@ -1,12 +1,11 @@
-import { useState } from "react";
+import { useState, useContext } from "react";
 import styles from "./Search.module.css";
 import Card from "../components/Card";
-import  { useContext } from "react";
 import { ThemeContext } from "../context/ThemeContext";
 
-
 function Search() {
-   const { theme }= useContext(ThemeContext);
+  const { theme } = useContext(ThemeContext);
+
   const [query, setQuery] = useState("");
   const [products, setProducts] = useState([]);
   const [loading, setLoading] = useState(false);
@@ -14,7 +13,9 @@ function Search() {
   const [searched, setSearched] = useState(false);
 
   const [history, setHistory] = useState(() => {
-    return JSON.parse(localStorage.getItem("searchHistory") || "[]");
+    return JSON.parse(
+      localStorage.getItem("searchHistory") || "[]"
+    );
   });
 
   async function searchProducts(search) {
@@ -68,11 +69,17 @@ function Search() {
   }
 
   return (
-    <section className={`${styles.container} ${theme === "dark"? styles.dark : ""} `}>
-
+    <section
+      className={`${styles.container} ${
+        theme === "dark" ? styles.dark : ""
+      }`}
+    >
       <h1>Sök produkter</h1>
 
-      <form className={styles.searchForm} onSubmit={handleSubmit}>
+      <form
+        className={styles.searchForm}
+        onSubmit={handleSubmit}
+      >
         <input
           type="search"
           placeholder="Vad söker du?"
@@ -115,7 +122,10 @@ function Search() {
       )}
 
       {products.length > 0 && (
-        <Card products={products} />
+        <Card
+          products={products}
+          showFavoriteButton={true}
+        />
       )}
 
     </section>
