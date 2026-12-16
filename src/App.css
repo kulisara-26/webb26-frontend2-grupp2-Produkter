@@ -188,7 +188,7 @@
 /* Ljust tema */
 .light-theme {
     background-color: #F1E8DC;
-    color: #244b3c;
+    color: #1f01b8;
     min-height: 100vh;
     transition: all 0.3s ease;
 }
@@ -196,7 +196,7 @@
 /* Mörkt tema */
 .dark-theme {
     background-color: #1e1e1e;
-    color: #ffffff;
+    color: white;
     min-height: 100vh;
     transition: all 0.3s ease;
 }
@@ -206,15 +206,11 @@
 .dark-theme h2,
 .dark-theme h3,
 .dark-theme p,
-.dark-theme a {
-    color: #ffffff;
-}
-.dark-theme {
-    background-color: #1e1e1e;
+.dark-theme a
+.dark-theme heading {
     color: white;
-    min-height: 100vh;
+  
 }
-
 .dark-theme main {
     background-color: #1e1e1e;
     color: white;

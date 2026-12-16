@@ -31,3 +31,43 @@ h1, h2{
     padding: 5px;
     border-radius: 10px;
 }
+/* DARK THEME */
+
+:global(.dark-theme) .detaljVy {
+    color: white;
+}
+
+:global(.dark-theme) .detaljVy h1,
+:global(.dark-theme) .detaljVy h2,
+:global(.dark-theme) .detaljVy h3 {
+    color: white;
+}
+
+:global(.dark-theme) .productImg {
+    border-color: #C6A15B;
+}
+
+:global(.dark-theme) .reviewSection {
+    border-color: #C6A15B;
+    color: white;
+}
+
+:global(.dark-theme) .nextBtn {
+    color: white;
+    background-color: #333;
+    border-color: #C6A15B;
+}
+
+:global(.dark-theme) .detaljVy button {
+    background-color: #333;
+    color: white;
+    border: 1px solid #C6A15B;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+:global(.dark-theme) .detaljVy button:hover {
+    background-color: #C6A15B;
+    color: #222;
+}
