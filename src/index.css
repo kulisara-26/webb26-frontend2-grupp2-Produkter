@@ -34,8 +34,8 @@
 
 body {
   margin: 0;
-   display: flex;
-    place-items: center;
+  display: flex;
+  place-items: center;
 }
 
 #root {
@@ -95,11 +95,18 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
-/* Light mode */
+
+  /* Light mode */
 .light-theme {
   background-color: #F1E8DC;
   color: #244b3c;
   min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+main {
+  flex: 1;
 }
 
 /* Dark mode */
@@ -107,4 +114,12 @@ code {
   background-color: #222;
   color: white;
   min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+/* Main content */
+main {
+  flex: 1;
 }

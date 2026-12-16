@@ -190,6 +190,8 @@
     background-color: #F1E8DC;
     color: #1f01b8;
     min-height: 100vh;
+    display: flex;
+    flex-direction: column;
     transition: all 0.3s ease;
 }
 
@@ -198,8 +200,14 @@
     background-color: #1e1e1e;
     color: white;
     min-height: 100vh;
-    transition: all 0.3s ease;
-}
+    display: flex;
+    flex-direction: column;
+    main {
+        flex: 1;
+    }
+
+
+
 
 /* Rubriker i mörkt tema */
 .dark-theme h1,
