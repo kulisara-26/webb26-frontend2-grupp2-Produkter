@@ -99,7 +99,7 @@ code {
   /* Light mode */
 .light-theme {
   background-color: #F1E8DC;
-  color: #244b3c;
+  color: #1f01b8;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
