@@ -20,7 +20,6 @@ function App() {
           <Routes>
             <Route path="*" element={<Notfound />} />
             <Route path="/" element={<Home />} />
-            <Route path="/products" element={<h1></h1>} />
             <Route path="/search" element={<Search />} />
             <Route path="/favorites" element={<MinSamling />} />
             <Route path="/products/:id" element={<DetaljVy />} />
