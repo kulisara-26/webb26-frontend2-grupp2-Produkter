@@ -69,6 +69,24 @@ Startsidan visar även ett laddningsmeddelande medan produkterna hämtas och ett
 VG kraven:  
 Jag har implementerat ett mörkt läge (Dark Theme) med en egen ThemeContext och ThemeProvider.
 Användaren kan byta mellan ljust och mörkt läge med en knapp i Header. Temat påverkar hela applikationen och det valda temat sparas i localStorage, så att inställningen finns kvar även efter att sidan laddas om.
+
+
+###Roll 2. Salma - Uppfyllda krav
+ Branch: detaljvy
+
+G-krav
+
+Jag har byggt och utvecklat detaljvyn (Detaljvy.jsx) och dess styling komponent Detaljvy.module.css. I detaljvyn kan användaren se mer information om en vald produkt, som bild, varumärke, namn,  pris, produktbeskrivning och recensioner från DummyJSON API:et. Med useParams hämtas produkt ID:et från URL:en och används för att hämta rätt produkt och informationen som tillhör från DummyJSON API:et med fetch.
+
+Om ett produkt-ID inte existerar finns det ett tydligt meddelande istället för en trasig sida. Jag har också lagt till en länk som tar användaren tillbaka till startsidan. I detaljvyn finns det även en tillbakaknapp med useNavigate som tar användaren tillbaka till den föregående sidan. Det finns även en favoritknapp som låter användaren lägga till eller ta bort en produkt från favoritlistan, för G-Kravet använde den först en props-lösning som senare utvecklades till en FavoritesContext för VG-kraven.
+
+
+VG-krav
+
+Jag har implementerat FavoritesContext med en egen FavoritesProvider för att hantera favoriter gemensamt i appen. Med useContext kan de olika komponenterna/pages läsa och uppdatera favoritlistan utan att informationen behöver skickas via props.
+Jag har även ändrat så att favoritknappen använder sig av FavoritesContext istället för props. 
+Jag har även lagt till så att användaren kan se antalet favoriter i headern (Header.jsx) som uppdateras när favoritlistan ändras.Favoritlistan sparas i localStorage och användarens valda favoriter finns kvar även efter att sidan laddas om.
+
 ### Roll 3 – Ola Elmaghraby: Sökfunktion
 
 **Branch:** `feature/sok-form`
