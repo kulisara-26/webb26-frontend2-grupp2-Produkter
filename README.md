@@ -61,12 +61,14 @@ På söksidan används showFavoriteButton={true} för att användaren ska kunna 
 Komponenterna använder useContext för att få tillgång till favoriterna.
 
 5. Uppfyllda krav – G och VG
-Roll 1 kulisara har uppfyllt.
-G kraven: Branch : feature/startsida
+  Roll 1 
+###   kulisara Raksawong uppfyllda krav.
+    Branch : feature/startsida
+G-krav
 Jag har arbetat med att utveckla startsidan(home.jsx) och hämta produktinformation från DummyJSON API. Jag har även skapat en återanvändbar Card-komponent(Card.jsx) som visar produktbild, varumärke, produktnamn och pris.
 När användaren klickar på ett produktkort navigeras användaren till produktens detaljsida. Jag har också arbetat med en gemensam Header med navigation via NavLink, där den aktiva sidan markeras.
 Startsidan visar även ett laddningsmeddelande medan produkterna hämtas och ett felmeddelande om hämtningen misslyckades.  Jag ska även skapa en 404-sida (Notfound.jsx) för adresser som inte finns.
-VG kraven:  
+VG-krav:  
 Jag har implementerat ett mörkt läge (Dark Theme) med en egen ThemeContext och ThemeProvider.
 Användaren kan byta mellan ljust och mörkt läge med en knapp i Header. Temat påverkar hela applikationen och det valda temat sparas i localStorage, så att inställningen finns kvar även efter att sidan laddas om.
 
