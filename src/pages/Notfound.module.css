@@ -1,11 +1,11 @@
 .error{
-    color: black;
+    color:  #1e1e1e;
     font-size: 60px;
     font-weight: bold; 
     font-family: Georgia, serif;
 }
 .errorsms{
-    color:black;
+    color: #1e1e1e;
     font-size:50px;
     font-weight: bold;
     font-family: Georgia, serif;
