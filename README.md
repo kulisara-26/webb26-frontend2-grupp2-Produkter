@@ -43,8 +43,22 @@ Card visar följande produktinformation:
 Varje produkt har en unik key baserad på produktens ID.
 När användaren klickar på en produkt navigeras användaren till produktens detaljsida via React Router (NavLink).
 <Card products={products} />
+**showFavoriteButton**
+
+En boolean-prop som bestämmer om favoritknappen ska visas. Standardvärdet är false.
+
+På söksidan används showFavoriteButton={true} för att användaren ska kunna lägga till och ta bort favoriter direkt i sökresultaten.
 
  Favoriter
+ Favoriter hanteras med FavoritesContext och FavoritesProvider.
+
+- `favorite`: En array med användarens favoriter.
+- `addFavorite(product)`: Lägger till en favorit.
+- `removeFavorite(id)`: Tar bort en favorit.
+- `isFavorite(id)`: Kontrollerar om produkten är en favorit.
+- `updateFavorite(id, updates)`: Uppdaterar information om en favorit.
+
+Komponenterna använder useContext för att få tillgång till favoriterna.
 
 5. Uppfyllda krav – G och VG
 Roll 1 kulisara har uppfyllt.
@@ -55,6 +69,28 @@ Startsidan visar även ett laddningsmeddelande medan produkterna hämtas och ett
 VG kraven:  
 Jag har implementerat ett mörkt läge (Dark Theme) med en egen ThemeContext och ThemeProvider.
 Användaren kan byta mellan ljust och mörkt läge med en knapp i Header. Temat påverkar hela applikationen och det valda temat sparas i localStorage, så att inställningen finns kvar även efter att sidan laddas om.
+### Roll 3 – Ola Elmaghraby: Sökfunktion
+
+**Branch:** `feature/sok-form`
+
+#### G-krav
+
+- Jag har skapat ett sökformulär med useState, value och onChange.
+- Jag hämtar produkter från DummyJSON API med fetch.
+- Jag visar sökresultaten med den gemensamma Card-komponenten.
+- Jag har lagt till validering för tomma sökfält.
+- Jag visar ett meddelande när sökningen inte ger några resultat.
+- Jag visar laddningsmeddelande och felmeddelande.
+
+#### VG-krav
+
+- Jag sparar de fem senaste unika sökningarna i localStorage.
+- Användaren kan klicka på tidigare sökningar för att söka igen.
+- Sökhistoriken finns kvar efter omladdning.
+- Jag använder FavoritesContext genom Card-komponenten.
+- Användaren kan lägga till och ta bort favoriter direkt i sökresultaten.
+
+Jag har även anpassat söksidan till ljust och mörkt läge med ThemeContext.
 
 # React + Vite
 
