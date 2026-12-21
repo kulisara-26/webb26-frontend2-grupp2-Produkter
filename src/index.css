@@ -99,7 +99,7 @@ code {
   /* Light mode */
 .light-theme {
   background-color: #F1E8DC;
-  color: #244b3c;
+  color:  #1f01b8;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
@@ -108,18 +108,38 @@ code {
 main {
   flex: 1;
 }
+/* Ljust tema */
+.light-theme {
+    background-color: #F1E8DC;
+    color: #1f01b8;
+    min-height: 100vh;
+    transition: all 0.3s ease;
+}
 
-/* Dark mode */
+/* Mörkt tema */
 .dark-theme {
-  background-color:  #1e1e1e;
-  color: white;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  flex: 1;
+    background-color: #1e1e1e;
+    color: white;
+    min-height: 100vh;
+    transition: all 0.3s ease;
 }
 
-/* Main content */
-main {
-  flex: 1;
+/* Rubriker i mörkt tema */
+.dark-theme h1,
+.dark-theme h2,
+.dark-theme h3,
+.dark-theme p,
+.dark-theme a {
+    color: white;
+  
+}
+.dark-theme main {
+    background-color: #1e1e1e;
+    color: white;
+}
+
+.dark-theme header,
+.dark-theme footer {
+    background-color: #111111;
+    color: white;
 }
