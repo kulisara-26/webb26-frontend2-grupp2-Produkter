@@ -1,9 +1,17 @@
-import { useState, createContext } from "react";
+import { useState, createContext, useEffect } from "react";
 
 export const FavoritesContext = createContext();
 
 export const FavoritesProvider = ({ children }) => {
-  const [favorite, setFavorite] = useState([]);
+  
+    const [favorite, setFavorite] = useState(() => {
+        const savedFavorites = localStorage.getItem("favorites");
+        return savedFavorites ? JSON.parse(savedFavorites): [];
+    });
+
+    useEffect(()=> {
+        localStorage.setItem("favorites", JSON.stringify(favorite));
+    },[favorite]);
 
   function addFavorite(product) {
     setFavorite((prev) => {
