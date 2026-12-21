@@ -8,7 +8,7 @@ import { FavoritesContext } from "../context/FavoritesContext";
 
 function DetaljVy() {
 
-    const { favorite, addFavorite, removeFavorite, isFavorite } = useContext(FavoritesContext);
+    const { addFavorite, removeFavorite, isFavorite } = useContext(FavoritesContext);
     const { id } = useParams();
     const navigate = useNavigate();
     const [product, setProduct] = useState(null);
@@ -39,14 +39,15 @@ function DetaljVy() {
         [id]);
 
     if (error) {
-       
-        return(
-         <>
-         <h4>Denna produkt finns inte.</h4>
-        <Link to="/">Tillbaka till startsidan</Link>
-        
-        </>
-    )}
+
+        return (
+            <>
+                <h4>Denna produkt finns inte.</h4>
+                <Link to="/">Tillbaka till startsidan</Link>
+
+            </>
+        )
+    }
 
     if (!product) {
         return <p>Laddar...</p>;
@@ -55,28 +56,38 @@ function DetaljVy() {
 
     return (
         <>
-            <button onClick={() => navigate(-1)}>Tillbaka</button>
 
             <div className={styles.detaljVy}>
 
-                <h1>{product.title}</h1>
-                <h2>{product.brand}</h2>
-                <img className={styles.productImg} src={product.thumbnail} alt={product.title} />
+                <div className={styles.productLayout}>
 
-                <p><strong>Pris:</strong> {product.price} kr</p>
+                    <div className={styles.productImgsection}>
 
-                {isFavorite(product.id) ?(
-                    <button onClick={() => removeFavorite(product.id)}>
-                        Ta bort från favoriter 🖤
-                    </button>
-                 ):(
-                    <button onClick={() => addFavorite(product)}>Lägg till i favoriter 🤍</button>
-                )}
-                <p><strong>Produktbeskrivning:</strong> {product.description}</p>
+                        <button className={styles.backButton} onClick={() => navigate(-1)}><strong>Tillbaka</strong></button>
+                        <img className={styles.productImg} src={product.thumbnail} alt={product.title} />
+
+                    </div>
 
 
+                    <div className={styles.productInfo}>
+                        <h1>{product.title}</h1>
+                        <h2>{product.brand}</h2>
 
 
+                        <h3>Pris: {product.price} kr</h3>
+
+                        {isFavorite(product.id) ? (
+                            <button className={styles.favoriteButton} onClick={() => removeFavorite(product.id)}>
+                                Ta bort från favoriter 🖤
+                            </button>
+                        ) : (
+                            <button className={styles.favoriteButton} onClick={() => addFavorite(product)}>Lägg till i favoriter 🤍</button>
+                        )}
+                        <h4>Produktbeskrivning:</h4>
+                        <p>{product.description}</p>
+                    </div>
+
+                </div>
 
                 <section className={styles.reviewSection}>
                     <h3>Recensioner</h3>
