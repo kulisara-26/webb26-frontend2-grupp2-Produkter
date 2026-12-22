@@ -32,16 +32,16 @@ Gruppmedlem
 
 
 Roll 1 kulisara raksawong
-Startsida och produktlista
+Översitk
 
 Roll 2 Salma
-Produktsida och produktdetaljer
+Detaljvy
 
 Roll 3 Ola
 Sökfunktion
 
 Roll 4 Tugce
-Favoriter
+Min samling
 
 4. Komponent Kontrakt
 Card
