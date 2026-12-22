@@ -117,6 +117,21 @@ Jag har även lagt till så att användaren kan se antalet favoriter i headern (
 
 Jag har även anpassat söksidan till ljust och mörkt läge med ThemeContext.
 
+
+
+Roll 4 - Tugce har uppfyllt:
+G-kraven (branch: min samling)
+
+Jag har byggt sidan Min samling (MinSamling.jsx och stylat den med MinSamling.module.css) Här kan användaren se alla produkter som är sparade som favoriter. Produkterna visas med vår gemensamma Card-komponent (card.jsx)
+
+Om användaren inte har sparat några favoriter än visas ett meddelande som säger att listan är tom, tillsammans med en länk tillbaka till startsidan. Varje favorit har också en knapp för att ta bort produkten från samlingen.
+
+Jag har även byggt ett formulär där användaren kan välja en favoritprodukt, skriva en egen anteckning och sätta ett betyg mellan 1 och 5. Formuläret kollar att alla fält som måste fyllas i är ifyllda innan man kan skicka det, och visar tydliga felmeddelanden om något saknas.
+
+VG-kraven:
+Sidan hämtar och uppdaterar favoriterna via FavoriteContext med useContext i stället för props. Anteckningar och betyg skickas in i favoriten så att de sparas tillsammans med favoritlistan i localStorage och finns kvar även efter att sidan laddas om.  
+
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
