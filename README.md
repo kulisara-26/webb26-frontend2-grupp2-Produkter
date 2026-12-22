@@ -76,7 +76,9 @@ Jag har implementerat ett mörkt läge (Dark Theme) med en egen ThemeContext och
 Användaren kan byta mellan ljust och mörkt läge med en knapp i Header. Temat påverkar hela applikationen och det valda temat sparas i localStorage, så att inställningen finns kvar även efter att sidan laddas om.
 
 
-**###Roll 2. Salma - Uppfyllda krav**
+**###Roll 2. Salma  Uppfyllda krav**
+
+ 
  Branch: detaljvy
 
 G-krav
