@@ -5,21 +5,21 @@ Projektet använder DummyJSON API för att hämta produktinformation.
 API: https://dummyjson.com/products
 2. En person skapar installation och start av projektet
    
--Steg 1 – Skapa en projektmapp
+  -Steg 1 – Skapa en projektmapp
 
--Steg 2 - Öppna VS-code och öppna terminal
+  -Steg 2 - Öppna VS-code och öppna terminal
 
--Steg 3 - Starta ett nytt React Projekt
+  -Steg 3 - Starta ett nytt React Projekt
 npm create vite@latest .
 React -> Javascript + ReactCompiler -> ESLint -> Yes 
 npm install react-router-dom@6.3 
 npm run dev  för att öppna sedan adressen som visas i terminalen, vanligtvis:   http://localhost:5173
 
--Steg 4 -Skapa header och foot components. 
+  -Steg 4 -Skapa header och foot components. 
 
--Steg 5 -Skapa ett gemensamt repo på GitHub och  bjuder in övriga som collaborators.
+  -Steg 5 -Skapa ett gemensamt repo på GitHub och  bjuder in övriga som collaborators.
 
--Steg 6 -Gruppmedlemmar kopiera URL från Github:
+  -Steg 6 -Gruppmedlemmar kopiera URL från Github:
 
 Öppna View och gå till Command palette..
 väljer clone
@@ -27,18 +27,23 @@ väljer clone
 Kör npm install.
 Kör npm run dev.
 
-4. Gruppmedlemmar och roller
+3. Gruppmedlemmar och roller
 Gruppmedlem
+
+
 Roll 1 kulisara raksawong
 Startsida och produktlista
+
 Roll 2 Salma
 Produktsida och produktdetaljer
+
 Roll 3 Ola
 Sökfunktion
+
 Roll 4 Tugce
 Favoriter
 
-5. Komponent Kontrakt
+4. Komponent Kontrakt
 Card
 Card är en återanvändbar komponent som visar produkter från API:et. Komponenten används på flera sidor, exempelvis startsidan och söksidan.
 Prop:
