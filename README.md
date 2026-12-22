@@ -43,11 +43,6 @@ Card visar följande produktinformation:
 Varje produkt har en unik key baserad på produktens ID.
 När användaren klickar på en produkt navigeras användaren till produktens detaljsida via React Router (NavLink).
 <Card products={products} />
-**showFavoriteButton**
-
-En boolean-prop som bestämmer om favoritknappen ska visas. Standardvärdet är false.
-
-På söksidan används showFavoriteButton={true} för att användaren ska kunna lägga till och ta bort favoriter direkt i sökresultaten.
 
  Favoriter
  Favoriter hanteras med FavoritesContext och FavoritesProvider.
@@ -114,9 +109,6 @@ Jag har även lagt till så att användaren kan se antalet favoriter i headern (
 - Sökhistoriken finns kvar efter omladdning.
 - Jag använder FavoritesContext genom Card-komponenten.
 - Användaren kan lägga till och ta bort favoriter direkt i sökresultaten.
-
-Jag har även anpassat söksidan till ljust och mörkt läge med ThemeContext.
-
 
 
 Roll 4 - Tugce har uppfyllt:
